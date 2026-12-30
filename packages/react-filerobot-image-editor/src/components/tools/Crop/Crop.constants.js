@@ -4,6 +4,8 @@ import Ellipse from '@scaleflex/icons/ellipse';
 import Landscape from '@scaleflex/icons/landscape';
 import Portrait from '@scaleflex/icons/portrait';
 import ImageOutline from '@scaleflex/icons/image-outline';
+import CropClassicTv from '@scaleflex/icons/crop-classic-tv';
+import CropCinemaScope from '@scaleflex/icons/crop-cinema-scope';
 
 /** Internal Dependencies */
 import { CUSTOM_CROP, ELLIPSE_CROP, ORIGINAL_CROP } from 'utils/constants';
@@ -32,6 +34,19 @@ export const DEFAULT_CROP_PRESETS = [
     descriptionKey: '9:16',
     ratio: toPrecisedFloat(9 / 16),
     icon: Portrait,
+  },
+  {
+    titleKey: 'classicTv',
+    descriptionKey: '4:3',
+    ratio: toPrecisedFloat(4 / 3),
+    icon: CropClassicTv,
+
+  },
+  {
+    titleKey: 'cinemascope',
+    descriptionKey: '21:9',
+    ratio: toPrecisedFloat(21 / 9),
+    icon: CropCinemaScope, // optional
   },
   {
     titleKey: 'ellipse',

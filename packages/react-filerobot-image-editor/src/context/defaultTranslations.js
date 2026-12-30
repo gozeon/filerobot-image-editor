@@ -27,6 +27,8 @@ export default {
   annotateTabLabel: 'Annotate',
   resize: 'Resize',
   resizeTab: 'Resize',
+  inpaintTab: "Inpainting",
+  inpaintToolDo: "Inpaint",
   imageName: 'Image name',
   invalidImageError: 'Invalid image provided.',
   uploadImageError: 'Error while uploading the image.',

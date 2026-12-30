@@ -91,6 +91,13 @@ export default {
     angle: 60,
     componentType: 'slider', // slider | buttons
   },
+  [TOOLS_IDS.INPAINT]: {
+    strokeWidth: 10,
+    stroke: '#faf604',
+    tension: 0.5,
+    lineCap: 'round',
+    selectAnnotationAfterDrawing: true,
+  },
   tabsIds: [],
   defaultTabId: TABS_IDS.ADJUST,
   defaultToolId: TOOLS_IDS.CROP,

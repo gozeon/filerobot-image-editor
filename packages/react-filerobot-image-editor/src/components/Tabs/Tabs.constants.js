@@ -6,6 +6,7 @@ import {
   ImageFilters,
   Watermark,
   Resize,
+  Shine
 } from '@scaleflex/icons';
 
 /** Internal Dependencies */
@@ -43,5 +44,10 @@ export const AVAILABLE_TABS = [
     id: TABS_IDS.RESIZE,
     labelKey: 'resizeTab',
     icon: Resize,
+  },
+  {
+    id: TABS_IDS.INPAINT,
+    labelKey: 'inpaintTab',
+    icon: Shine,
   },
 ];

@@ -12,7 +12,7 @@ const selectTab = (state, payload) =>
         toolId: TABS_TOOLS[payload.tabId][0],
         selectionsIds: [],
         pointerCssIcon:
-          payload.tabId === TABS_IDS.ANNOTATE
+          (payload.tabId === TABS_IDS.ANNOTATE || payload.tabId === TABS_IDS.INPAINT)
             ? POINTER_ICONS.DRAW
             : POINTER_ICONS.DEFAULT,
       };

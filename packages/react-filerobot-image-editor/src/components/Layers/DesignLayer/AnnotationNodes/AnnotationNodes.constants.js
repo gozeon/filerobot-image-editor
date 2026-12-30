@@ -17,4 +17,5 @@ export const ANNOTATION_NAMES_TO_COMPONENT = {
   [TOOLS_IDS.LINE]: LineNode,
   [TOOLS_IDS.ARROW]: ArrowNode,
   [TOOLS_IDS.PEN]: LineNode,
+  [TOOLS_IDS.INPAINT]: LineNode,
 };
